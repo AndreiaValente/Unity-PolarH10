@@ -31,19 +31,19 @@ Built on top of [BLE4Unity](https://github.com/andreiavalente/BLE4Unity). Tested
 
 Open **Tools → Polar H10 Stream**. Set your output folder and file prefix, then click **Scan for Polar Devices**. The window will scan up to 3 times automatically. Make sure your Polar H10 is worn and the electrodes are moist.
 
-![Scanning for devices](screenshots/scanning.png)
+<img src="screenshots/scanning.png" width="400">
 
 ### 2. Connect
 
 Select your device from the list and click **Connect & Stream**. The window subscribes to Heart Rate and PMD (ECG + ACC) services, then starts the data streams. This takes a few seconds.
 
-![Device found](screenshots/device_list.png)
+<img src="screenshots/device_list.png" width="400">
 
 ### 3. Record
 
 Once connected, recording starts automatically. You'll see real-time heart rate, HRV (RMSSD), ECG waveform, and 3-axis accelerometer data. CSV files are written continuously to your output folder.
 
-![Recording with live graphs](screenshots/recording.png)
+<img src="screenshots/recording.png" width="400">
 
 Press **Stop Recording** to pause CSV writing — data keeps flowing in the background but isn't saved or displayed. Press **Start Recording** again to open fresh CSV files with a new timestamp.
 
